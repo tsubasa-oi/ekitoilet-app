@@ -1,10 +1,61 @@
 import type { Metadata } from 'next';
+import { M_PLUS_1p, Oswald } from 'next/font/google';
 import './globals.css';
-import { Toaster } from '@/components/ui/sonner';
+import { Providers } from '@/components/providers';
+import { Footer } from '@/components/Footer';
+
+const mplus1p = M_PLUS_1p({
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  variable: '--font-mplus1p',
+  display: 'swap',
+});
+
+const oswald = Oswald({
+  subsets: ['latin'],
+  weight: ['400', '500', '700'],
+  variable: '--font-oswald',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
-  title: 'Web Frontend',
-  description: 'User management application',
+  title: {
+    default: 'EKITOILET(エキトイレ) - 東京23区JR駅トイレ検索',
+    template: '%s | EKITOILET(エキトイレ)',
+  },
+  description:
+    '東京23区のJR駅内トイレ情報を検索できるサービス。ウォシュレット、多機能トイレ、おむつ交換台、パウダーコーナーなど設備情報を詳しく掲載。駅名・路線から簡単検索。',
+  keywords: [
+    '駅 トイレ',
+    'JR トイレ',
+    '東京 駅 トイレ',
+    '山手線 トイレ',
+    'ウォシュレット 駅',
+    '多機能トイレ 駅',
+    'おむつ交換 駅',
+    'パウダールーム 駅',
+  ],
+  openGraph: {
+    type: 'website',
+    locale: 'ja_JP',
+    siteName: 'EKITOILET(エキトイレ)',
+    title: 'EKITOILET(エキトイレ) - 東京23区JR駅トイレ検索',
+    description:
+      '東京23区のJR駅内トイレ情報を検索できるサービス。ウォシュレット、多機能トイレ、おむつ交換台、パウダーコーナーなど設備情報を詳しく掲載。',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'EKITOILET(エキトイレ) - 東京23区JR駅トイレ検索',
+    description:
+      '東京23区のJR駅内トイレ情報を検索できるサービス。ウォシュレット、多機能トイレ、おむつ交換台など設備情報を詳しく掲載。',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  alternates: {
+    canonical: 'https://ekitoilet.com',
+  },
 };
 
 export default function RootLayout({
@@ -13,10 +64,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang='ja'>
-      <body className='bg-background'>
-        <main className='min-h-screen'>{children}</main>
-        <Toaster closeButton />
+    <html lang='ja' className={`${mplus1p.variable} ${oswald.variable}`}>
+      <body className='bg-background font-[family-name:var(--font-mplus1p)] flex flex-col min-h-screen'>
+        <Providers>
+          <main className='flex-1'>{children}</main>
+          <Footer />
+        </Providers>
       </body>
     </html>
   );

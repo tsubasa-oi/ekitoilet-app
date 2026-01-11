@@ -2,8 +2,6 @@ import { z } from 'zod';
 import { ApiError } from './api-error';
 import { errorResponseSchema } from '@/schemas/error-response.schema';
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3000';
-
 type FetchOptions = {
   method?: string;
   headers?: Record<string, string>;
@@ -19,8 +17,6 @@ export async function fetcher<T>(
   schema: z.Schema<T>,
   options?: FetchOptions
 ): Promise<T> {
-  const url = new URL(path, API_BASE_URL);
-
   const fetchOptions: RequestInit = {
     method: options?.method,
     headers: options?.headers,
@@ -34,7 +30,7 @@ export async function fetcher<T>(
     fetchOptions.body = JSON.stringify(options.body);
   }
 
-  const response = await fetch(url.toString(), fetchOptions);
+  const response = await fetch(path, fetchOptions);
 
   if (!response.ok) {
     const errorJson = await response.json().catch(() => ({}));

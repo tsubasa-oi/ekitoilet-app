@@ -1,0 +1,908 @@
+nearest_car_id,direction_en
+4494,Yokohama-bound
+3569,Takasaki-bound
+3570,Yokohama-bound
+3571,Takasaki-bound
+3573,Yokohama-bound
+3576,Yokohama-bound
+3585,Takasaki-bound
+3587,Yokohama-bound
+3589,Shinjuku-bound
+3590,Osaki-bound
+3594,Yokohama-bound
+3596,Takasaki-bound
+3627,Yokohama-bound
+3633,Omiya-bound
+3648,Yokohama-bound
+3549,Shibuya-bound / Shinagawa-bound
+3550,Shibuya-bound / Shinagawa-bound
+3583,Shinjuku-bound
+3551,Shibuya-bound / Shinagawa-bound
+3552,Shibuya-bound / Shinagawa-bound
+3553,Omiya-bound / Osaki-bound
+3554,Omiya-bound / Osaki-bound
+3556,Omiya-bound / Yokohama-bound
+3557,Omiya-bound / Yokohama-bound
+3558,Shibuya-bound / Shinagawa-bound
+3560,Shibuya-bound / Shinagawa-bound
+3561,Omiya-bound / Osaki-bound
+3563,Omiya-bound / Yokohama-bound
+3564,Omiya-bound / Yokohama-bound
+3565,Omiya-bound / Yokohama-bound
+3567,Omiya-bound / Yokohama-bound
+3568,Shinjuku-bound / Shinagawa-bound
+3572,Takasaki-bound
+3575,Takasaki-bound
+3577,Yokohama-bound
+3579,Osaki-bound
+3580,Shinjuku-bound
+3581,Shinjuku-bound
+3582,Osaki-bound
+3584,Shinjuku-bound / Shinagawa-bound
+3586,Takasaki-bound
+3588,Yokohama-bound
+3592,Shinjuku-bound / Shinagawa-bound
+3595,Yokohama-bound
+3597,Takasaki-bound
+3599,Takasaki-bound
+3600,Takasaki-bound
+3601,Takasaki-bound
+3603,Shinjuku-bound
+3605,Shinjuku-bound / Shibuya-bound
+3606,Shinjuku-bound / Shibuya-bound
+3608,Shinjuku-bound
+3609,Shibuya-bound
+3610,Shinjuku-bound / Chiba-bound
+3612,Ikebukuro-bound / Shibuya-bound
+3614,Nakano-bound / Chiba-bound
+3615,Nakano-bound / Chiba-bound
+3617,Tachikawa-bound / Tokyo-bound
+3618,Tachikawa-bound / Tokyo-bound
+3620,Osaki-bound
+3621,Osaki-bound
+3622,Osaki-bound
+3624,Osaki-bound
+3625,Omiya-bound
+3626,Omiya-bound
+3628,Yokohama-bound
+3630,Yokohama-bound
+3631,Yokohama-bound
+3634,Omiya-bound
+3635,Omiya-bound
+3636,Omiya-bound
+3638,Ikebukuro-bound / Shibuya-bound
+3639,Nakano-bound / Chiba-bound
+3641,Osaki-bound
+3642,Osaki-bound
+3643,Osaki-bound
+3644,Osaki-bound
+3646,Omiya-bound
+3647,Omiya-bound
+3649,Yokohama-bound
+3651,Yokohama-bound
+3652,Yokohama-bound
+3654,Omiya-bound
+4406,Shinjuku-bound / Musashi-Kosugi-bound
+3724,Yokohama-bound
+3732,Omiya-bound
+3742,Yokohama-bound
+3744,Omiya-bound
+3656,Omiya-bound
+3658,Omiya-bound
+3659,Ikebukuro-bound / Shibuya-bound
+3660,Ikebukuro-bound / Shibuya-bound
+3662,Nakano-bound / Chiba-bound
+3664,Nakano-bound / Chiba-bound
+3665,Tachikawa-bound / Tokyo-bound
+3667,Omiya-bound / Osaki-bound
+3669,Omiya-bound / Yokohama-bound
+3670,Ikebukuro-bound / Shibuya-bound
+3671,Ikebukuro-bound / Shibuya-bound
+3673,Nakano-bound / Chiba-bound
+3674,Nakano-bound / Chiba-bound
+3676,Tachikawa-bound / Tokyo-bound
+3678,Omiya-bound / Osaki-bound
+3679,Omiya-bound / Yokohama-bound
+3681,Ikebukuro-bound / Shibuya-bound
+3682,Ikebukuro-bound / Shibuya-bound
+3684,Ikebukuro-bound / Shibuya-bound
+3685,Ikebukuro-bound / Shibuya-bound
+3687,Nakano-bound / Chiba-bound
+3689,Nakano-bound / Chiba-bound
+3690,Nakano-bound / Chiba-bound
+3692,Tachikawa-bound / Tokyo-bound
+3694,Omiya-bound / Yokohama-bound
+3695,Omiya-bound / Yokohama-bound
+3697,Ikebukuro-bound / Shinjuku-bound
+3698,Ikebukuro-bound / Shinjuku-bound
+3700,Ikebukuro-bound / Shinjuku-bound
+3701,Ikebukuro-bound / Shinjuku-bound
+3703,Ikebukuro-bound / Shinjuku-bound
+3705,Ikebukuro-bound / Shinjuku-bound
+3706,Ikebukuro-bound / Shinjuku-bound
+3708,Ueno-bound
+3709,Ueno-bound
+3710,Ueno-bound
+3713,Shinjuku-bound
+3718,Shinjuku-bound
+3714,Shinjuku-bound
+3715,Shinjuku-bound
+3717,Shinjuku-bound
+3712,Ueno-bound
+3719,Shinjuku-bound
+3721,Omiya-bound
+3722,Omiya-bound
+3723,Omiya-bound
+3725,Yokohama-bound
+3727,Yokohama-bound
+3728,Yokohama-bound
+3730,Yokohama-bound
+3731,Yokohama-bound
+3734,Omiya-bound
+3735,Omiya-bound
+3737,Omiya-bound
+3738,Omiya-bound
+3740,Omiya-bound
+3741,Shinjuku-bound
+3743,Yokohama-bound
+3745,Omiya-bound
+3747,Omiya-bound / Shinjuku-bound
+3749,Omiya-bound / Yokohama-bound
+3750,Ueno-bound / Shinjuku-bound
+3751,Omiya-bound / Shinjuku-bound
+3753,Omiya-bound / Yokohama-bound
+3754,Omiya-bound / Shinjuku-bound
+3756,Omiya-bound
+3757,Osaki-bound
+3758,Osaki-bound
+3759,Omiya-bound / Shinjuku-bound
+3761,Omiya-bound / Shinjuku-bound
+3763,Omiya-bound / Ueno-bound
+3764,Omiya-bound / Ueno-bound
+3766,Omiya-bound / Ueno-bound
+3769,Omiya-bound / Shinjuku-bound
+3768,Omiya-bound / Ueno-bound
+3771,Omiya-bound / Shinjuku-bound
+3772,Omiya-bound / Shinjuku-bound
+3774,Omiya-bound / Shinjuku-bound
+3775,Omiya-bound / Shinjuku-bound
+4408,Shinjuku-bound / Musashi-Kosugi-bound
+3839,Ueno-bound
+3847,Matsudo-bound
+3865,Ueno-bound
+3778,Omiya-bound / Ueno-bound
+3780,Omiya-bound / Ueno-bound
+3781,Omiya-bound / Ueno-bound
+3783,Omiya-bound / Ueno-bound
+3784,Omiya-bound / Ueno-bound
+3786,Omiya-bound / Shinjuku-bound
+3787,Omiya-bound / Shinjuku-bound
+3789,Omiya-bound / Shinjuku-bound
+3790,Omiya-bound / Shinjuku-bound
+3792,Omiya-bound / Shinjuku-bound
+3797,Omiya-bound / Ueno-bound
+3794,Omiya-bound / Ueno-bound
+3795,Omiya-bound / Ueno-bound
+3798,Omiya-bound / Ueno-bound
+3800,Omiya-bound / Ueno-bound
+3802,Omiya-bound / Ueno-bound
+3803,Omiya-bound / Ueno-bound
+3807,Omiya-bound / Ueno-bound
+3808,Omiya-bound / Ueno-bound
+3810,Ikebukuro-bound / Ueno-bound
+3811,Ikebukuro-bound / Ueno-bound
+3813,Ikebukuro-bound / Ueno-bound
+3815,Ikebukuro-bound / Ueno-bound
+3816,Ikebukuro-bound / Ueno-bound
+3818,Ikebukuro-bound / Ueno-bound
+3819,Ikebukuro-bound / Ueno-bound
+3821,Ikebukuro-bound / Ueno-bound
+3823,Omiya-bound / Ueno-bound
+3825,Ueno-bound
+3826,Ueno-bound
+3827,Ueno-bound
+3828,Ueno-bound
+3830,Ikebukuro-bound
+3831,Ikebukuro-bound
+3832,Ueno-bound
+3833,Ueno-bound
+3834,Ueno-bound
+3836,Ikebukuro-bound
+3837,Ikebukuro-bound
+3838,Ikebukuro-bound
+3840,Ueno-bound
+3842,Ueno-bound
+3843,Ueno-bound
+3845,Ueno-bound
+3846,Ueno-bound
+3849,Matsudo-bound
+3850,Matsudo-bound
+3852,Matsudo-bound
+3853,Matsudo-bound
+3855,Omiya-bound / Ueno-bound
+3856,Omiya-bound / Ueno-bound
+3858,Matsudo-bound / Ueno-bound
+3859,Matsudo-bound / Ueno-bound
+3861,Matsudo-bound / Ueno-bound
+3862,Matsudo-bound
+3863,Matsudo-bound
+3866,Ueno-bound
+3867,Ueno-bound
+3869,Ueno-bound
+3870,Ueno-bound
+3872,Ueno-bound
+3873,Matsudo-bound
+3874,Ueno-bound
+3875,Matsudo-bound / Ueno-bound
+3876,Matsudo-bound / Ueno-bound
+3878,Matsudo-bound / Ueno-bound
+3880,Matsudo-bound / Ueno-bound
+3881,Matsudo-bound / Ueno-bound
+3883,Matsudo-bound / Ueno-bound
+3884,Matsudo-bound / Ueno-bound
+3886,Matsudo-bound / Ueno-bound
+3888,Tokyo-bound
+3889,Tokyo-bound
+3890,Ikebukuro-bound
+3891,Ikebukuro-bound
+3893,Yokohama-bound
+3894,Omiya-bound
+3895,Omiya-bound
+3897,Matsudo-bound
+4411,Shinjuku-bound / Yokohama-bound
+3900,Tokyo-bound
+3917,Tokyo-bound
+3934,Tokyo-bound
+3957,Tokyo-bound
+4010,Omiya-bound
+3901,Tokyo-bound
+3905,Tokyo-bound
+3903,Omiya-bound
+3904,Omiya-bound
+3906,Tokyo-bound
+3907,Ikebukuro-bound
+3908,Ikebukuro-bound
+3909,Yokohama-bound
+3910,Yokohama-bound
+3912,Omiya-bound
+3913,"From Ueno, Matsudo-bound"
+3914,Matsudo-bound
+3915,Matsudo-bound
+3916,Ueno-bound / Omiya-bound
+3918,Tokyo-bound
+3922,Tokyo-bound
+3921,Omiya-bound / Matsudo-bound
+3923,Tokyo-bound
+3924,Ikebukuro-bound
+3925,Ikebukuro-bound
+3926,Yokohama-bound
+3927,Yokohama-bound
+3929,Omiya-bound
+3930,"From Ueno, Matsudo-bound"
+3931,Matsudo-bound
+3932,Matsudo-bound
+3935,Tokyo-bound
+3937,Omiya-bound / Matsudo-bound
+3938,Omiya-bound / Matsudo-bound
+3940,Shinagawa-bound / Matsudo-bound
+3941,Shinagawa-bound / Matsudo-bound
+3943,Omiya-bound / Yokohama-bound
+3945,Matsudo-bound / Shinagawa-bound
+3946,Matsudo-bound / Shinagawa-bound
+3948,Omiya-bound / Yokohama-bound
+3949,Omiya-bound / Yokohama-bound
+3951,Omiya-bound / Yokohama-bound
+3952,Ikebukuro-bound / Tokyo-bound
+3954,Matsudo-bound / Shinagawa-bound
+3956,"From Ueno, Omiya-bound"
+3958,Tokyo-bound
+3959,Tokyo-bound
+3961,Omiya-bound
+3962,Omiya-bound
+3963,Omiya-bound
+3964,Omiya-bound
+3967,Chiba-bound
+3968,Chiba-bound
+3969,Ueno-bound
+3970,Ueno-bound
+3971,Ueno-bound
+3972,Ueno-bound
+3974,Tokyo-bound
+3975,Tokyo-bound
+3976,Nakano-bound / Chiba-bound
+3977,Nakano-bound / Chiba-bound
+3978,Nakano-bound / Chiba-bound
+3981,Nakano-bound / Chiba-bound
+3983,Nakano-bound / Chiba-bound
+3984,Nakano-bound / Chiba-bound
+3986,Nakano-bound / Chiba-bound
+3987,Nakano-bound / Chiba-bound
+3989,Nakano-bound / Chiba-bound
+3991,Nakano-bound / Chiba-bound
+3992,Nakano-bound / Chiba-bound
+3994,Nakano-bound / Chiba-bound
+3996,Tokyo-bound / Chiba-bound
+3997,Tokyo-bound / Chiba-bound
+3999,Tokyo-bound / Chiba-bound
+4000,Ueno-bound
+4001,Ueno-bound
+4003,Shinagawa-bound
+4004,Shinjuku-bound
+4005,Shinjuku-bound
+4006,Omiya-bound
+4007,Omiya-bound
+4009,Yokohama-bound
+4011,Omiya-bound
+4012,Omiya-bound
+4414,Shinjuku-bound / Yokohama-bound
+4025,Omiya-bound
+4016,Ueno-bound
+4017,Shinagawa-bound
+4018,Shinagawa-bound
+4019,Shinjuku-bound
+4020,Shinjuku-bound
+4022,Omiya-bound
+4023,Yokohama-bound
+4024,Yokohama-bound
+4026,Omiya-bound
+4028,Omiya-bound
+4029,Yokohama-bound
+4030,Ueno-bound
+4031,Ueno-bound
+4033,Shinagawa-bound
+4034,Shinagawa-bound
+4035,Shinjuku-bound
+4036,Shinjuku-bound
+4038,Omiya-bound
+4039,Omiya-bound
+4041,Yokohama-bound
+4042,Yokohama-bound
+4043,Omiya-bound
+4044,Omiya-bound
+4046,Yokohama-bound
+4047,Ueno-bound
+4048,Shinagawa-bound
+4049,Shinagawa-bound
+4050,Shinjuku-bound
+4051,Shinjuku-bound
+4053,Yokohama-bound
+4054,Yokohama-bound
+4055,Omiya-bound
+4056,Omiya-bound
+4070,Yokohama-bound
+4059,Ueno-bound
+4060,Shinagawa-bound
+4061,Shinagawa-bound
+4062,Shinjuku-bound
+4063,Shinjuku-bound
+4065,Yokohama-bound
+4066,Yokohama-bound
+4067,Omiya-bound
+4068,Omiya-bound
+4069,Yokohama-bound
+4122,Yokohama-bound
+4071,Ueno-bound
+4072,Ueno-bound
+4074,Shinagawa-bound
+4075,Shinagawa-bound
+4076,Shinjuku-bound
+4077,Shinjuku-bound
+4079,Omiya-bound
+4080,Omiya-bound
+4082,Yokohama-bound
+4084,Chiba-bound / Yokohama-bound
+4085,Chiba-bound / Yokohama-bound
+4087,Chiba-bound / Yokohama-bound
+4089,Chiba-bound / Yokohama-bound
+4090,Omiya-bound
+4091,Omiya-bound
+4093,Yokohama-bound
+4094,Ueno-bound
+4095,Ueno-bound
+4096,Ueno-bound
+4097,Shinagawa-bound
+4098,Shinagawa-bound
+4100,Shinjuku-bound
+4101,Shinjuku-bound
+4103,Omiya-bound
+4104,Omiya-bound
+4105,Yokohama-bound
+4106,Yokohama-bound
+4108,Omiya-bound
+4109,Yokohama-bound
+4110,Yokohama-bound
+4111,Ueno-bound
+4112,Shinagawa-bound
+4113,Shinagawa-bound
+4114,Shinjuku-bound
+4116,Omiya-bound
+4117,Yokohama-bound
+4118,Yokohama-bound
+4120,Omiya-bound
+4121,Yokohama-bound
+4124,Shinagawa-bound
+4058,Yokohama-bound
+4125,Shinagawa-bound
+4126,Shinjuku-bound
+4417,Chiba-bound / Yokohama-bound
+4128,Omiya-bound
+4129,Yokohama-bound
+4131,Omiya-bound
+4132,Omiya-bound
+4133,Yokohama-bound
+4134,Yokohama-bound
+4136,Ueno-bound
+4137,Ueno-bound
+4138,Shinagawa-bound
+4139,Shinagawa-bound
+4140,Shinjuku-bound
+4142,Shinjuku-bound
+4143,Omiya-bound
+4144,Omiya-bound
+4146,Yokohama-bound
+4147,Yokohama-bound
+4149,Omiya-bound
+4150,Yokohama-bound
+4151,Yokohama-bound
+4165,Soga-bound
+4166,Soga-bound
+4167,Soga-bound
+4168,Soga-bound
+4169,Soga-bound
+4174,Fuchu-Hommachi-bound
+4175,Soga-bound
+4176,Soga-bound
+4177,Fuchu-Hommachi-bound
+4178,Fuchu-Hommachi-bound
+4179,Fuchu-Hommachi-bound
+4180,Fuchu-Hommachi-bound
+4181,Soga-bound
+4182,Soga-bound
+4183,Soga-bound
+4184,Soga-bound
+4185,Chiba-bound / Yokohama-bound
+4186,Chiba-bound / Yokohama-bound
+4187,Chiba-bound / Yokohama-bound
+4188,Chiba-bound / Yokohama-bound
+4189,Chiba-bound / Yokohama-bound
+4190,Chiba-bound / Yokohama-bound
+4191,Chiba-bound / Yokohama-bound
+4192,Chiba-bound / Yokohama-bound
+4193,Chiba-bound / Yokohama-bound
+4194,Chiba-bound / Yokohama-bound
+4195,Ueno-bound / Tokyo-bound
+4196,Ueno-bound / Tokyo-bound
+4197,Ueno-bound / Tokyo-bound
+4198,Tokyo-bound
+4199,Tachikawa-bound
+4200,Tachikawa-bound
+4201,Omiya-bound / Yokohama-bound
+4202,Omiya-bound / Yokohama-bound
+4203,Omiya-bound / Yokohama-bound
+4204,Ueno-bound / Tokyo-bound
+4205,Ueno-bound / Tokyo-bound
+4206,Ueno-bound / Tokyo-bound
+4207,Tokyo-bound
+4208,Tokyo-bound
+4209,Tachikawa-bound
+4210,Tachikawa-bound
+4211,Tachikawa-bound
+4212,Omiya-bound / Yokohama-bound
+4214,Omiya-bound / Yokohama-bound
+4215,Nakano-bound / Chiba-bound
+4217,Nakano-bound / Chiba-bound
+4219,Nakano-bound / Chiba-bound
+4220,Shinjuku-bound / Tokyo-bound
+4222,Shinjuku-bound / Tokyo-bound
+4223,Shinjuku-bound / Tokyo-bound
+4225,Nakano-bound / Chiba-bound
+4227,Nakano-bound / Chiba-bound
+4228,Nakano-bound / Chiba-bound
+4230,Nakano-bound / Chiba-bound
+4232,Nakano-bound / Chiba-bound
+4233,Nakano-bound / Chiba-bound
+4235,Nakano-bound / Chiba-bound
+4236,Nakano-bound / Chiba-bound
+4238,Nakano-bound / Chiba-bound
+4239,Nakano-bound / Chiba-bound
+4241,Nakano-bound / Chiba-bound
+4243,Shinjuku-bound / Tokyo-bound
+4244,Shinjuku-bound / Tokyo-bound
+4246,Shinjuku-bound / Tokyo-bound
+4248,Nakano-bound / Chiba-bound
+4420,Chiba-bound / Yokohama-bound
+4361,Chiba-bound
+4369,Omiya-bound
+4250,Nakano-bound / Chiba-bound
+4252,Chiba-bound
+4253,Chiba-bound
+4254,Chiba-bound
+4256,Shinjuku-bound
+4257,Ueno-bound
+4258,Ueno-bound
+4259,Shinagawa-bound
+4261,Ueno-bound
+4262,Shinagawa-bound
+4263,Shinagawa-bound
+4264,Shinagawa-bound
+4265,Tokyo-bound / Shinagawa-bound
+4267,Omiya-bound / Yokohama-bound
+4269,Chiba-bound / Yokohama-bound
+4270,Omiya-bound / Yokohama-bound
+4272,Omiya-bound / Yokohama-bound
+4273,Omiya-bound / Yokohama-bound
+4275,Tokyo-bound / Shinagawa-bound
+4277,Omiya-bound / Yokohama-bound
+4278,Chiba-bound / Yokohama-bound
+4280,Omiya-bound / Yokohama-bound
+4281,Omiya-bound / Yokohama-bound
+4283,Tokyo-bound / Shinagawa-bound
+4284,Tokyo-bound / Shinagawa-bound
+4286,Omiya-bound / Yokohama-bound
+4288,Omiya-bound / Yokohama-bound
+4289,Omiya-bound / Yokohama-bound
+4291,Omiya-bound / Yokohama-bound
+4296,Chiba-bound / Yokohama-bound
+4301,Tokyo-bound / Shinagawa-bound
+4302,Tokyo-bound / Shinagawa-bound
+4303,Tokyo-bound / Shinagawa-bound
+4304,Tokyo-bound / Shinagawa-bound
+4305,Tokyo-bound / Shinagawa-bound
+4306,Tokyo-bound / Shinagawa-bound
+4307,Tokyo-bound / Shinagawa-bound
+4308,Tokyo-bound / Shinagawa-bound
+4309,Ueno-bound
+4310,Ueno-bound
+4311,Ueno-bound
+4312,Shinagawa-bound
+4313,Shinagawa-bound
+4314,Shinagawa-bound
+4315,Shinagawa-bound
+4316,Omiya-bound
+4317,Omiya-bound
+4319,Omiya-bound
+4320,Yokohama-bound
+4321,Yokohama-bound
+4322,Yokohama-bound
+4324,Ueno-bound
+4325,Ueno-bound
+4327,Shinagawa-bound
+4328,Omiya-bound
+4329,Omiya-bound
+4330,Yokohama-bound
+4331,Yokohama-bound
+4334,Tokyo-bound / Shinagawa-bound
+4340,Omiya-bound / Yokohama-bound
+4335,Omiya-bound
+4336,Omiya-bound
+4332,Tokyo-bound / Shinagawa-bound
+4339,Tokyo-bound / Shinagawa-bound
+4342,Omiya-bound / Yokohama-bound
+4343,Shibuya-bound
+4344,Shibuya-bound
+4346,Shibuya-bound
+4347,Shibuya-bound
+4349,Ueno-bound
+4350,Ueno-bound
+4351,Ueno-bound
+4352,Omiya-bound
+4353,Omiya-bound
+4355,Omiya-bound
+4356,Yokohama-bound
+4357,Yokohama-bound
+4359,Yokohama-bound
+4360,Yokohama-bound
+4362,Chiba-bound
+4364,Chiba-bound
+4365,Chiba-bound
+4367,Yokohama-bound
+4368,Yokohama-bound
+4377,Yokohama-bound
+4378,Yokohama-bound
+4390,Omiya-bound
+4392,Yokohama-bound
+3602,Osaki-bound
+3574,Takasaki-bound
+3555,Omiya-bound / Yokohama-bound
+3559,Shibuya-bound / Shinagawa-bound
+3562,Omiya-bound / Osaki-bound
+3566,Omiya-bound / Yokohama-bound
+3578,Osaki-bound
+3591,Shinjuku-bound / Shinagawa-bound
+3593,Shinjuku-bound / Shinagawa-bound
+3598,Yokohama-bound
+3604,Shinjuku-bound / Osaki-bound
+4439,Shinjuku-bound
+4440,Shibuya-bound
+3611,Shinjuku-bound / Chiba-bound
+3613,Ikebukuro-bound / Shibuya-bound
+3616,Tachikawa-bound / Tokyo-bound
+4441,Yokohama-bound
+3619,Osaki-bound
+3623,Osaki-bound
+3629,Yokohama-bound
+4442,Yokohama-bound
+3632,Yokohama-bound
+3637,Omiya-bound
+3640,Tachikawa-bound / Tokyo-bound
+3645,Omiya-bound
+3650,Yokohama-bound
+4443,Yokohama-bound
+3653,Yokohama-bound
+4444,Omiya-bound
+3655,Omiya-bound
+3657,Omiya-bound
+3661,Ikebukuro-bound / Shibuya-bound
+3663,Nakano-bound / Chiba-bound
+3666,Tachikawa-bound / Tokyo-bound
+3668,Omiya-bound / Yokohama-bound
+4371,Omiya-bound
+4379,Yokohama-bound
+4380,Shibuya-bound
+4381,Ueno-bound
+4382,Omiya-bound
+4383,Yokohama-bound
+4384,Chiba-bound
+4386,Yokohama-bound
+4387,Yokohama-bound
+4391,Omiya-bound
+4394,Yokohama-bound
+4393,Yokohama-bound
+4395,Yokohama-bound
+4396,Omiya-bound
+4397,Omiya-bound
+4398,Omiya-bound
+4399,Omiya-bound / Yokohama-bound
+4400,Omiya-bound / Yokohama-bound
+4401,Omiya-bound / Yokohama-bound
+4402,Omiya-bound / Yokohama-bound
+4403,Omiya-bound / Yokohama-bound
+4404,Omiya-bound / Yokohama-bound
+4405,Omiya-bound / Yokohama-bound
+4407,Shinjuku-bound / Musashi-Kosugi-bound
+4409,Shinjuku-bound / Yokohama-bound
+4410,Shinjuku-bound / Yokohama-bound
+4412,Shinjuku-bound / Yokohama-bound
+4413,Shinjuku-bound / Yokohama-bound
+4415,Chiba-bound / Yokohama-bound
+4416,Chiba-bound / Yokohama-bound
+4418,Chiba-bound / Yokohama-bound
+4419,Chiba-bound / Yokohama-bound
+4421,Shibuya-bound
+4422,Shibuya-bound
+4423,Shibuya-bound
+4425,Shinagawa-bound
+4426,Shinagawa-bound
+4427,Shinjuku-bound / Rinkai Line-bound
+4429,Shinjuku-bound / Rinkai Line-bound
+4434,Shinjuku-bound / Yokohama-bound
+4436,Shibuya-bound / Shinagawa-bound
+4437,Shibuya-bound / Shinagawa-bound
+4430,Shinjuku-bound / Yokohama-bound
+4432,Shinjuku-bound / Yokohama-bound
+3672,Ikebukuro-bound / Shibuya-bound
+3675,Nakano-bound / Chiba-bound
+3677,Tachikawa-bound / Tokyo-bound
+3680,Omiya-bound / Yokohama-bound
+3683,Ikebukuro-bound / Shibuya-bound
+3686,Nakano-bound / Chiba-bound
+3688,Nakano-bound / Chiba-bound
+3691,Tachikawa-bound / Tokyo-bound
+3693,Omiya-bound / Osaki-bound
+3696,Ikebukuro-bound / Shinjuku-bound
+3699,Ikebukuro-bound / Shinjuku-bound
+3702,Ikebukuro-bound / Shinjuku-bound
+3704,Ikebukuro-bound / Shinjuku-bound
+3707,Ikebukuro-bound / Shinjuku-bound
+3711,Ueno-bound
+3716,Shinjuku-bound
+4445,Shinjuku-bound
+4446,Shinjuku-bound
+3720,Omiya-bound
+4447,Omiya-bound
+3726,Yokohama-bound
+3729,Yokohama-bound
+3733,Omiya-bound
+3736,Omiya-bound
+3739,Ueno-bound / Shinjuku-bound
+3746,Ueno-bound / Shinjuku-bound
+3748,Omiya-bound / Yokohama-bound
+3752,Omiya-bound / Yokohama-bound
+4448,Omiya-bound / Ueno-bound
+3755,Omiya-bound / Shinjuku-bound
+3760,Omiya-bound / Shinjuku-bound
+3762,Omiya-bound / Ueno-bound
+3765,Omiya-bound / Ueno-bound
+3767,Omiya-bound / Ueno-bound
+4449,Omiya-bound / Ueno-bound
+4450,Omiya-bound / Shinjuku-bound
+4451,Omiya-bound / Shinjuku-bound
+3770,Omiya-bound / Shinjuku-bound
+3773,Omiya-bound / Shinjuku-bound
+3776,Omiya-bound / Shinjuku-bound
+3777,Omiya-bound / Ueno-bound
+3779,Omiya-bound / Ueno-bound
+4452,Omiya-bound / Ueno-bound
+3782,Omiya-bound / Ueno-bound
+3785,Omiya-bound / Ueno-bound
+4453,Omiya-bound / Shinjuku-bound
+3788,Omiya-bound / Shinjuku-bound
+4454,Omiya-bound / Shinjuku-bound
+3791,Omiya-bound / Shinjuku-bound
+4455,Omiya-bound / Shinjuku-bound
+3793,Omiya-bound / Shinjuku-bound
+4456,Omiya-bound / Ueno-bound
+3796,Omiya-bound / Ueno-bound
+3799,Omiya-bound / Ueno-bound
+3801,Omiya-bound / Ueno-bound
+3809,Ikebukuro-bound / Ueno-bound
+4457,Ikebukuro-bound / Ueno-bound
+3812,Ikebukuro-bound / Ueno-bound
+4458,Ikebukuro-bound / Ueno-bound
+3814,Ikebukuro-bound / Ueno-bound
+3817,Ikebukuro-bound / Ueno-bound
+3820,Ikebukuro-bound / Ueno-bound
+3822,Omiya-bound / Ueno-bound
+3824,Omiya-bound / Ueno-bound
+4459,Ueno-bound
+3829,Ikebukuro-bound
+4460,Ueno-bound
+3835,Ueno-bound
+3841,Ueno-bound
+3844,Ueno-bound
+3848,Matsudo-bound
+3851,Matsudo-bound
+3854,Matsudo-bound
+3857,Omiya-bound / Ueno-bound
+3860,Matsudo-bound / Ueno-bound
+3864,Matsudo-bound
+3868,Ueno-bound
+3871,Matsudo-bound
+3877,Matsudo-bound / Ueno-bound
+3879,Matsudo-bound / Ueno-bound
+3882,Matsudo-bound / Ueno-bound
+3885,Matsudo-bound / Ueno-bound
+3887,Matsudo-bound / Ueno-bound
+3892,Yokohama-bound
+3896,"From Ueno, Matsudo-bound"
+3898,Matsudo-bound
+3899,"From Ueno, Omiya-bound"
+3911,Omiya-bound
+3920,Omiya-bound / Matsudo-bound
+3928,Omiya-bound
+3933,"From Ueno, Omiya-bound"
+3939,"From Ueno, Matsudo-bound"
+3942,Ikebukuro-bound / Tokyo-bound
+3944,Matsudo-bound / Shinagawa-bound
+3947,Matsudo-bound / Shinagawa-bound
+4461,Omiya-bound
+3950,Omiya-bound / Yokohama-bound
+3953,Omiya-bound / Yokohama-bound
+3955,Matsudo-bound / Shinagawa-bound
+3960,Tokyo-bound
+3965,Omiya-bound
+4462,Tokyo-bound
+3973,Tokyo-bound
+4463,Nakano-bound / Chiba-bound
+3979,Nakano-bound / Chiba-bound
+3982,Nakano-bound / Chiba-bound
+3985,Nakano-bound / Chiba-bound
+3988,Nakano-bound / Chiba-bound
+3990,Nakano-bound / Chiba-bound
+3993,Nakano-bound / Chiba-bound
+3995,Nakano-bound / Chiba-bound
+4464,Tokyo-bound / Chiba-bound
+3998,Tokyo-bound / Chiba-bound
+4002,Shinagawa-bound
+4008,Yokohama-bound
+4013,Omiya-bound
+4014,Yokohama-bound
+4015,Ueno-bound
+4021,Omiya-bound
+4027,Omiya-bound
+4032,Ueno-bound
+4037,Shinjuku-bound
+4040,Omiya-bound
+4045,Yokohama-bound
+4052,Omiya-bound
+4057,Yokohama-bound
+4064,Omiya-bound
+4073,Ueno-bound
+4078,Shinjuku-bound
+4081,Yokohama-bound
+4086,Chiba-bound / Yokohama-bound
+4088,Chiba-bound / Yokohama-bound
+4092,Yokohama-bound
+4099,Shinjuku-bound
+4102,Omiya-bound
+4107,Omiya-bound
+4115,Shinjuku-bound
+4119,Omiya-bound
+4468,Omiya-bound
+4465,Omiya-bound
+4466,Omiya-bound
+4467,Omiya-bound
+4123,Ueno-bound
+4127,Shinjuku-bound
+4130,Yokohama-bound
+4135,Ueno-bound
+4141,Shinjuku-bound
+4145,Omiya-bound
+4148,Omiya-bound
+4469,Fuchu-Hommachi-bound
+4470,Fuchu-Hommachi-bound
+4471,Fuchu-Hommachi-bound
+4472,Fuchu-Hommachi-bound
+4473,Fuchu-Hommachi-bound
+4474,Tokyo-bound
+4475,Tokyo-bound
+4476,Tachikawa-bound
+4477,Tokyo-bound
+4213,Omiya-bound / Yokohama-bound
+4478,Nakano-bound / Chiba-bound
+4479,Nakano-bound / Chiba-bound
+4216,Nakano-bound / Chiba-bound
+4218,Nakano-bound / Chiba-bound
+4221,Shinjuku-bound / Tokyo-bound
+4224,Shinjuku-bound / Tokyo-bound
+4226,Nakano-bound / Chiba-bound
+4229,Nakano-bound / Chiba-bound
+4231,Nakano-bound / Chiba-bound
+4234,Nakano-bound / Chiba-bound
+4480,Nakano-bound / Chiba-bound
+4237,Nakano-bound / Chiba-bound
+4240,Nakano-bound / Chiba-bound
+4242,Nakano-bound / Chiba-bound
+4245,Shinjuku-bound / Tokyo-bound
+4247,Shinjuku-bound / Tokyo-bound
+4249,Nakano-bound / Chiba-bound
+4251,Nakano-bound / Chiba-bound
+4255,Chiba-bound
+4481,Shinjuku-bound
+4482,Shinjuku-bound
+4483,Shinjuku-bound
+4260,Ueno-bound
+4266,Tokyo-bound / Shinagawa-bound
+4268,Omiya-bound / Yokohama-bound
+4271,Omiya-bound / Yokohama-bound
+4274,Tokyo-bound / Shinagawa-bound
+4276,Omiya-bound / Yokohama-bound
+4279,Omiya-bound / Yokohama-bound
+4282,Omiya-bound / Yokohama-bound
+4285,Omiya-bound / Yokohama-bound
+4287,Chiba-bound / Yokohama-bound
+4290,Omiya-bound / Yokohama-bound
+4484,Tokyo-bound / Shinagawa-bound
+4485,Tokyo-bound / Shinagawa-bound
+4486,Ueno-bound
+4318,Omiya-bound
+4323,Yokohama-bound
+4326,Shinagawa-bound
+4337,Omiya-bound
+4333,Tokyo-bound / Shinagawa-bound
+4338,Tokyo-bound / Shinagawa-bound
+4487,Tokyo-bound / Shinagawa-bound
+4488,Tokyo-bound / Shinagawa-bound
+4341,Omiya-bound / Yokohama-bound
+4491,Ueno-bound
+4345,Shibuya-bound
+4348,Ueno-bound
+4492,Omiya-bound
+4354,Omiya-bound
+4358,Yokohama-bound
+4493,Yokohama-bound
+4363,Chiba-bound
+4366,Yokohama-bound
+4370,Omiya-bound
+4372,Omiya-bound
+4424,Shinagawa-bound
+4428,Shinjuku-bound / Rinkai Line-bound
+4431,Shinjuku-bound / Yokohama-bound
+4433,Shinjuku-bound / Yokohama-bound
+4435,Shinjuku-bound / Yokohama-bound
+4438,Shibuya-bound / Shinagawa-bound
+4495,Ueno-bound
+4496,Omiya-bound
+3805,Omiya-bound / Ueno-bound
+3804,Omiya-bound / Ueno-bound
+3806,Omiya-bound / Ueno-bound

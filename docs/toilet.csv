@@ -1,0 +1,145 @@
+toilet_id,gate_name,gate_name_en
+1,改札,Ticket Gate
+2,改札,Ticket Gate
+3,北改札,North Gate
+4,改札,Ticket Gate
+5,改札,Ticket Gate
+6,改札,Ticket Gate
+7,東,East
+8,北,North
+9,昭和通り,Showa-dori
+10,電気街・中央,Electric Town / Central
+11,6番線,Platform 6
+12,改札,Ticket Gate
+13,改札,Ticket Gate
+14,早稲田,Waseda
+15,北改札,North Gate
+16,南改札,South Gate
+17,西,West
+18,東,East
+19,都営地下鉄乗り換え,Toei Subway Transfer
+20,西,West
+21,改札,Ticket Gate
+22,改札,Ticket Gate
+23,西,West
+24,東,East
+25,東,East
+26,西,West
+27,北,North
+28,北,North
+29,改札,Ticket Gate
+30,西,West
+31,東,East
+32,南,South
+33,北,North
+34,北,North
+35,北,North
+36,表参道,Omotesando
+37,南・北,South / North
+38,西口駅前広場方面改札,West Exit Station Plaza Gate
+39,西口,West Exit
+40,改札,Ticket Gate
+41,南,South
+42,北,North
+43,改札,Ticket Gate
+44,北,North
+45,南,South
+46,東,East
+47,北(アトレ),North (atre)
+48,改札,Ticket Gate
+49,改札,Ticket Gate
+50,改札,Ticket Gate
+51,東・西,East / West
+52,中央,Central
+53,四ツ谷・麹町,Yotsuya / Kojimachi
+54,東口,East Exit
+55,北,North
+56,中央改札,Central Gate
+57,西,West
+58,北改札,North Gate
+59,改札,Ticket Gate
+60,中央改札,Central Gate
+61,東,East
+62,西,West
+63,お茶の水橋・聖橋,Ochanomizu Bridge / Hijiri Bridge
+64,改札,Ticket Gate
+65,改札,Ticket Gate
+66,西/中央西,West / Central West
+67,中央東,Central East
+68,東,East
+69,甲州街道・新南,Koshu-kaido / New South
+70,東南,Southeast
+71,5・6番線,Platforms 5-6
+72,改札,Ticket Gate
+73,改札,Ticket Gate
+74,改札,Ticket Gate
+75,改札,Ticket Gate
+76,北,North
+77,南,South
+78,東,East
+79,改札,Ticket Gate
+80,改札,Ticket Gate
+81,総武B4F②,Sobu B4F (2)
+82,総武B4F①,Sobu B4F (1)
+83,京葉B3南,Keiyo B3 South
+84,京葉B3北,Keiyo B3 North
+85,京葉地下八重洲口,Keiyo Underground Yaesu Exit
+86,地下手荷物預り所,Underground Baggage Storage
+87,グランスタ地下北口2,Gransta Underground North Exit 2
+88,グランスタ地下北口1,Gransta Underground North Exit 1
+89,八重洲地下中央口,Yaesu Underground Central Exit
+90,丸の内地下北口,Marunouchi Underground North Exit
+91,丸の内地下北口,Marunouchi Underground North Exit
+92,八重洲北口,Yaesu North Exit
+93,丸の内北口,Marunouchi North Exit
+94,丸の内中央口,Marunouchi Central Exit
+95,丸の内南口,Marunouchi South Exit
+96,八重洲南口,Yaesu South Exit
+97,東・西,East / West
+98,北,North
+99,北,North
+100,中央2,Central 2
+101,中央1,Central 1
+102,改札,Ticket Gate
+103,入谷改札,Iriya Gate
+104,公園改札,Park Gate
+105,11・12番線,Platforms 11-12
+106,不忍改札,Shinobazu Gate
+107,中央改札,Central Gate
+108,中央改札,Central Gate
+109,新幹線,Shinkansen
+111,京橋口,Kyobashi Exit
+112,日比谷・銀座,Hibiya / Ginza
+113,改札,Ticket Gate
+114,横須賀線,Yokosuka Line
+115,汐留地下,Shiodome Underground
+116,北,North
+118,改札,Ticket Gate
+119,中央改札,Central Gate
+120,ハチ公,Hachiko
+121,南,South
+122,新南,New South
+123,新幹線北,Shinkansen North
+124,新幹線南,Shinkansen South
+125,北,North
+126,エキュート品川,ecute Shinagawa
+127,東,East
+128,西,West
+129,西,West
+130,中央改札,Central Gate
+131,改札,Ticket Gate
+132,東,East
+133,西,West
+134,北,North
+135,中央,Central
+136,南,South
+137,改札,Ticket Gate
+138,北,North
+139,南,South
+140,北・東,North / East
+141,西・南,West / South
+142,南,South
+143,北,North
+144,赤羽,Akabane
+145,北,North
+146,改札,Ticket Gate
