@@ -324,3 +324,9 @@ src/app/products/
 # .env.local
 NEXT_PUBLIC_API_URL=http://localhost:3002
 ```
+
+## build手順
+※プロジェクトルート(ekitoilet-app直下で実行)
+1.IMAGE="us-central1-docker.pkg.dev/ekitoilet-prd/ekitoilet-app/web-frontend:$(git rev-parse --short HEAD)
+2.docker build --platform linux/amd64 -t "$IMAGE" ./web-frontend
+3.docker push "$IMAGE"

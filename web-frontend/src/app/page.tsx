@@ -189,7 +189,7 @@ export default function HomePage() {
       </section>
 
       {/* 検索フィルターセクション */}
-      <section className="container mx-auto px-4 max-w-2xl -mt-4">
+      <section className="container mx-auto px-4 max-w-2xl">
         <div className="bg-[var(--card)] rounded-xl p-4 border border-[var(--border)] shadow-sm">
           {/* 基本フィルター */}
           <div className="space-y-3">
